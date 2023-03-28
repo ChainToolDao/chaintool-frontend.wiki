@@ -1,4 +1,5 @@
-### Tips: 钱包生成过程均在本地完成，代码完全开源。任何人都无法获取到您的助记词及私钥，请放心使用。github地址：https://github.com/ChainToolDao
+钱包生成过程均在本地完成，代码完全开源。任何人都无法获取到您的助记词及私钥，请放心使用。github地址：https://github.com/ChainToolDao
+
 ## 作用：
 
 批量生成EVM钱包可以方便地生成多个以太坊账户。
