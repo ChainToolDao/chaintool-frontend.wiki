@@ -43,10 +43,12 @@ Base64编码是一种将二进制数据转换为可打印字符的编码方式�
 #### Text解码
 
 选择Base64并且选择解码的Text模式，在输入中输入编码值，点击确定后。将解码成对应的数据。提供复制按钮，可进行复制。
+
 ![image](https://user-images.githubusercontent.com/126214064/228175554-b63a9aa3-49bf-4565-be8c-c4e46459156b.png)
 
 
 #### Hex解码
 
 选择Base64并且选择解码的Hex模式，在输入中输入编码值，点击确定后。将解码成对应的数据。提供复制按钮，可进行复制。
+
 ![image](https://user-images.githubusercontent.com/126214064/228175698-a8a1acad-2fdb-4576-9bb3-85cda66f6335.png)
