@@ -47,21 +47,6 @@ ABI支持JSON格式， 并且支持Human-Readable格式。
 例如：我们可以直接访问https://chaintool.tech/abi/ETH/0xb8d7bA8A84D8d732b6a451197613Cb8974bAfF87 ，就可以自动添加主网下合约地址为0xb8d7bA8A84D8d732b6a451197613Cb8974bAfF87的合约。
 ![截屏2023-03-27 17 51 49](https://user-images.githubusercontent.com/126214064/228124078-62c74cde-cd07-4e63-9717-e80fe4d30024.png)
 
-
-目前已支持自动添加的网络：
-<!DOCTYPE html><figure class="md-table-fig" cid="n54" mdtype="table" style="box-sizing: border-box; margin: 1.2em 0px; overflow-x: auto; max-width: calc(100% + 16px); padding: 0px; cursor: default; caret-color: rgb(51, 51, 51); color: rgb(51, 51, 51); font-family: &quot;Open Sans&quot;, &quot;Clear Sans&quot;, &quot;Helvetica Neue&quot;, Helvetica, Arial, &quot;Segoe UI Emoji&quot;, sans-serif; font-size: 16px; font-style: normal; font-variant-caps: normal; font-weight: 400; letter-spacing: normal; orphans: auto; text-align: start; text-indent: 0px; text-transform: none; white-space: normal; widows: auto; word-spacing: 0px; -webkit-text-size-adjust: auto; -webkit-text-stroke-width: 0px; background-color: rgb(255, 255, 255); text-decoration: none;">
-
-网络名称 | 网络简称 | 链ID
--- | -- | --
-Ethereum Mainnet | ETH | 1
-Goerli | Goerli | 5
-Sepolia | Sepolia | 11155111
-Polygon Mainnet | MATIC | 137
-Mumbai | Mumbai | 80001
-BNB Chain | BNB | 56
-BNB Testnet Chain | Testnet BNB | 97
-
-</figure>
 格式为：https://chaintool.tech/abi/<网络简称/链ID>/<合约地址>
 
 例如，我们需要添加Ethereum Mainnet网络的0xb8d7bA8A84D8d732b6a451197613Cb8974bAfF87。我们通过已支持自动添加的网络表看，可知Ethereum Mainnet网络的网络简称为“ETH”，链ID为“1“。那我们就可以通过下面两个网址来自动添加这个网络。https://chaintool.tech/abi/ETH/0xb8d7bA8A84D8d732b6a451197613Cb8974bAfF87（https://chaintool.tech/abi/1/0xb8d7bA8A84D8d732b6a451197613Cb8974bAfF87）
@@ -71,7 +56,7 @@ BNB Testnet Chain | Testnet BNB | 97
 我们还可以通过分享合约来获得自动添加合约的网址（下文会继续介绍这个功能的具体使用）
 ![image-20230328105943822](https://user-images.githubusercontent.com/126214064/228124638-7481f5ea-bbf9-4659-9817-81fad817da82.png)
 
-注意：自动添加合约只支持已公开的合约，未公开的合约。无法获取ABI，不能自动添加，只能通过手动添加的方式进行添加。
+注意：通过别人分享的链接，添加未开源的合约时，请确认真实性。
 
 自动添加合约的信息：
 
@@ -118,8 +103,6 @@ ABI：通过区块链网络名称和合约地址自动获取ABI
 点击分享功能后，会将添加当前合约的链接复制到剪切板。我们可以把链接分享给好友，好友访问该链接可快速加载该合约。我们也可以将该链接进行收藏，下次我们访问该链接也可以自动选中该合约。
 
 ![image-20230328112147674](https://user-images.githubusercontent.com/126214064/228143809-7843a473-fd34-4a63-8f71-8db01dc22cb1.png)
-对于本地合约及暂未公开的合约，暂不支持分享功能。
-![image-20230328112229287](https://user-images.githubusercontent.com/126214064/228143858-bc8fdab2-27de-4362-9a1c-a6812a9009e4.png)
 #### 查看ABI功能
 
 当我们想查看当前ABI是具体调用了哪些函数，它们有哪些参数的时候，这个功能就派上用场了。
